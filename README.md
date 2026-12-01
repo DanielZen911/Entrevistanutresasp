@@ -5,7 +5,7 @@
 
 | Información | Descripción |
 |---|---|
-| Modalidad | Individual |
+| Modalidad | Equipos 3 personas |
 | Duración | 60 minutos |
 | Calificación máxima | 5.0 |
 | Tecnología | Java – Spring Boot |
